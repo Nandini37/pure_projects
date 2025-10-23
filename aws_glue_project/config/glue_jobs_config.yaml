@@ -1,0 +1,10 @@
+# Purpose: Defines each Glue ETL job's parameters
+# What to include for each job:
+# Job name and description
+# Script location (S3 path)
+# Input/output paths
+# Glue version and worker type
+# Number of workers (keep low for free tier!)
+# Job parameters and arguments
+# Schedule/trigger information
+# Learning tip: This acts as "infrastructure as code" - you can recreate your Glue jobs from this file.

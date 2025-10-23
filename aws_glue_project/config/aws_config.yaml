@@ -1,0 +1,8 @@
+# Purpose: AWS resource definitions and settings (non-sensitive)
+# What to include:
+# S3 bucket structure and naming conventions
+# Glue job configurations (DPU settings, timeouts)
+# Region preferences
+# Resource tags for organization
+# Retry policies and timeouts
+# Why YAML: More readable than JSON for configuration, supports comments
